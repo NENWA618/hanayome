@@ -24,7 +24,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY cms/package.json ./cms/package.json
 
 # Install dependencies (include dev deps for build)
-RUN pnpm install --frozen-lockfile --prod=false --filter astro-koharu
+RUN pnpm install --frozen-lockfile --prod=false --filter hanayome
 
 # Copy source files
 COPY . .
@@ -48,7 +48,7 @@ COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 COPY cms/package.json ./cms/package.json
 # Runtime dependencies only. Ignore the repository's developer-only `prepare`
 # hook (Husky is intentionally absent from this production stage).
-RUN pnpm install --frozen-lockfile --prod --ignore-scripts --filter astro-koharu
+RUN pnpm install --frozen-lockfile --prod --ignore-scripts --filter hanayome
 
 COPY --from=builder /app/dist/client ./dist/client
 COPY --from=builder /app/dist/server ./dist/server
