@@ -12,7 +12,7 @@
 # =============================================================================
 site:
   title: hanayome # 网站名称
-  alternate: hanayome # 网站英文名称 用于页脚、Logo、@ handle 等
+  alternate: 花嫁 # 网站英文名称 用于页脚、Logo、@ handle 等
   subtitle: 白纱与樱花的小角落 # 网站副标题
   name: hanayome # 作者名称 - 请修改为你的名字
   description: hanayome 的个人博客：随笔、笔记与一点点小傲娇 # 网站描述
@@ -360,7 +360,7 @@ moments:
 # 使用本地 CMS 编辑文章时也需要开启；修改后重启开发服务器或重新构建
 # =============================================================================
 editor:
-  enabled: true
+  enabled: false
 
 # =============================================================================
 # Colophon (落款)
@@ -488,10 +488,6 @@ navigation:
     icon: ri:home-heart-fill # 图标
   # - name: 书摘
   #   path: /reading
-  - name: 周刊
-    nameKey: nav.weekly
-    path: /weekly
-    icon: ri:newspaper-line
   # Optional explicit Moments position. When omitted, enabled Moments is inserted after Archives.
   # - feature: moments
   #   icon: ri:chat-smile-3-fill
@@ -519,14 +515,6 @@ navigation:
     nameKey: nav.about
     path: /about
     icon: fa6-regular:circle-user
-  - name: 歌单
-    nameKey: nav.music
-    path: /music
-    icon: ri:music-2-fill
-  - name: 写作室
-    path: /editor
-    localeIndependent: true
-    icon: ri:edit-box-line
 
 # =============================================================================
 # Christmas/Seasonal Features
@@ -683,7 +671,7 @@ comment:
 # -----------------------------------------------------------------------------
 analytics:
   umami:
-    enabled: true
+    enabled: false
     id: your-umami-id
     endpoint: https://stats.example.com
     # statistics_display:
@@ -715,32 +703,7 @@ seo:
 # Christmas/Seasonal Features
 # =============================================================================
 bgm:
-  enabled: true  # (有 audio 时自动启用，显式 false 可禁用)
-  # metingApi: https://163.hyc.moe/  # Meting API 地址，默认为 https://163.hyc.moe/，推荐自部署
-  audio:
-    - title: 最爱山山
-      list:
-        - https://music.163.com/playlist?id=8676645748
-    - title: Love Vocaloid
-      list:
-        - https://music.163.com/playlist?id=8882890045
-
-christmas:
-  enabled: false # 总开关
-  # features: # 各功能独立开关
-  #   snowfall: true # 飘雪效果
-  #   christmasColorScheme: true # 圣诞配色
-  #   christmasCoverDecoration: true # 封面装饰
-  #   christmasHat: true # 头像圣诞帽
-  #   readingTimeSnow: true # 阅读时间雪花图标
-  # snowfall: # 飘雪参数配置
-  #   speed: 0.5 # 下落速度 (0-1)
-  #   intensity: 0.7 # 雪花密度 (0-1)
-  #   mobileIntensity: 0.4 # 移动端密度（建议较低）
-  #   maxLayers: 6 # 最大层数
-  #   maxIterations: 8 # 最大迭代次数
-  #   mobileMaxLayers: 4 # 移动端最大层数
-  #   mobileMaxIterations: 6 # 移动端最大迭代次数
+  enabled: false
 
 # =============================================================================
 # Bangumi (Media Tracking)
@@ -751,10 +714,6 @@ christmas:
 #   label: 导航显示名称（可选，默认：追番）
 #   icon: 导航图标，Iconify 格式（可选，默认：ri:bilibili-fill）
 # -----------------------------------------------------------------------------
-bangumi:
-  userId: cosine
-  # label: 追番
-  # icon: ri:bilibili-fill
 
 # =============================================================================
 # Development Tools (Dev Only)

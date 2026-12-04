@@ -1,7 +1,7 @@
 ---
 title: 杂记：小事一则
 link: small-things
-catalog: false
+catalog: true
 date: 2026-12-04 22:00:00
 description: 一篇用来占位的杂记，以后会慢慢往里填东西。
 tags:
