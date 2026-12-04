@@ -202,6 +202,12 @@ friends:
         image: https://your-blog.com/avatar.jpg # 头像链接
         color: "#ffc0cb" # 主题色（可选）
   data: # 友链列表；同组内按这里的顺序展示
+    - site: QCNOTE
+      url: https://www.qcnote.com
+      owner: 時紡識
+      desc: 本地优先的个人笔记
+      image: https://www.qcnote.com/images/icons/note_icon.png
+      group: familiar
     - site: 余弦の博客
       url: https://blog.cosine.ren
       owner: cos
