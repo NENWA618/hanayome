@@ -208,6 +208,13 @@ friends:
       desc: 本地优先的个人笔记
       image: https://www.qcnote.com/images/icons/note_icon.png
       group: familiar
+    - site: 泯轲博客
+      url: https://ar.ci/
+      owner: 泯轲
+      desc: 咬咬稻草做动作，生活一点没烦恼！欢迎来到泯轲的博客！
+      image: https://ar.ci/content/uploadfile/202611/58231795871716.png
+      color: '#FF8C00'
+      group: community
     - site: 余弦の博客
       url: https://blog.cosine.ren
       owner: cos
